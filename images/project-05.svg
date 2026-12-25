@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#d9d9cd"/>
+<circle cx="1000" cy="130" r="240" fill="#69705a" opacity=".08"/>
+<path d="M0 620 Q260 470 520 620 T1200 590 V760 H0Z" fill="#69705a" opacity=".12"/>
+<g fill="#69705a"><text x="82" y="105" font-family="Arial,sans-serif" font-size="24" letter-spacing="8">SALES DATA</text>
+<text x="82" y="390" font-family="Georgia,serif" font-size="67">BUSINESS INSIGHTS</text>
+<path d="M82 455H1118" stroke="#69705a" stroke-width="2" opacity=".45"/>
+<text x="82" y="510" font-family="Arial,sans-serif" font-size="17" letter-spacing="6">VUKOSI · DATA ANALYST PORTFOLIO</text></g></svg>
